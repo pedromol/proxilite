@@ -1,0 +1,19 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Local proxy dumps & private provider configs
+proxies.txt
+*.proxies
+providers.local.json
+providers.json
+
+# IDE / OS
+.DS_Store
+.idea/
+.vscode/
